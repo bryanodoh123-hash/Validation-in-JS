@@ -1,0 +1,67 @@
+body {
+    background: linear-gradient(#063e7e, #00aaff);
+    background-size: 2000% 230%;
+    color: #ffffff;
+    
+    
+}
+
+#name {
+    font-family: 'Arial', sans-serif;
+    font-size: 24px;
+    font-weight: bold;
+    text-align: center;
+    margin-top: 20px;
+    
+
+}
+
+#guess {
+    font-family: 'Arial', sans-serif;
+    font-size: 24px;
+    text-align: center;
+    margin-top: 20px;
+    font-weight: bold;
+    width: 320px;
+}
+
+#result {
+    font-family: 'Arial', sans-serif;
+    font-size: 20px;
+    text-align: center;
+    margin: 20px auto;
+    border: 2px solid #ffffff;
+}
+
+#submit {
+    display: block;
+    margin: 20px auto;
+    padding: 10px 20px;
+    font-size: 18px;
+    background-color: #ffffff;
+    color: #063e7e;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+#timer {
+    font-family: 'Arial', sans-serif;
+    font-size: 18px;
+    text-align: center;
+    margin-top: 10px;
+}
+
+h1 {
+    font-family: 'Arial', sans-serif;
+    font-size: 36px;
+    text-align: center;
+    margin-top: 20px;
+}
+
+p {
+    font-family: 'Arial', sans-serif;
+    font-size: 18px;
+    text-align: center;
+    margin-top: 10px;
+}
